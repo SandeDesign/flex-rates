@@ -1,0 +1,21 @@
+{
+  "name": "flex-rates",
+  "version": "1.0.0",
+  "description": "Hourly rate calculation for flexible workers: shift surcharges, overtime, holiday allowance and markup.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "keywords": ["payroll", "flex", "hourly-rate", "surcharge", "overtime", "netherlands"],
+  "author": "SandeDesign",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
